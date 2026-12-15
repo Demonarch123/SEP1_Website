@@ -3,79 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <title>Setlog – Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-    <a class="logo" href="#">
-         <span class="logo-icon"></span>
-      <span class="logo-text">Setlog</span>
-    </a>
-<nav class="main-nav">
-    <a href="#" class="active"></a>Contact</nav>a>
-    <a href="#">About</a>
-      <a href="#">Examples</a>
-      <a href="#">My collection</a>
-      <a href="#">Contact</a>
-</nav>
-</header>
-<main>
-<section class="contact-intro">
-    <p class="section-label">05 / CONTACT</p>
-    <h1>Contact the developers</h1>
 
-    <p>Meet the SEP1 team behind Setlog. 
-        Send the developers a question or share feedback.</p>
-</section>
-<section class="developer-list"> </section>  
-<article class="developer-card"><img src="dvp1.jpg" alt="Team member photo">
-    <p class="member-role">SEP1 Team Member</p>
-<h2>Full name</h2>
-<a href=""mailto:developer1@example.com>VIA email adress</a>
-<a class="email-button" href="mailto:developer1@example.com">
-    Email developer</a>
-</article>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-text">Setlog</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="Reason.html">About</a>
+        <a href="Info_about_LEGOSet.html">Examples</a>
+        <a href="Collection.html">My collection</a>
+        <a href="Contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<article class="developer-card"><img src="dvp2.jpg" alt="Team member photo">
-    <p class="member-role">SEP1 Team Member</p>
-<h2>Full name</h2>
-<a href=""mailto:developer2@example.com>VIA email adress</a>
-<a class="email-button" href="mailto:developer2@example.com">
-    Email developer</a>
-</article>
+  <main class="container">
+    <section class="page-head">
+      <span class="eyebrow">05 / Contact</span>
+      <h1>Contact the developers</h1>
+      <p class="lead">Meet the SEP1 team behind Setlog. Send the developers a question or share feedback.</p>
+    </section>
 
-<article class="developer-card"><img src="dvp3.jpg" alt="Team member photo">
-    <p class="member-role">SEP1 Team Member</p>
-<h2>Full name</h2>
-<a href=""mailto:developer3@example.com>VIA email adress</a>
-<a class="email-button" href="mailto:developer3@example.com">
-    Email developer</a>
-</article>
+    <section class="grid-3 team-grid">
+      <!-- One card per group member. Replace the name, VIA email and, if you like, the <div class="photo"> with an <img>. -->
+     <!-- Member 1 -->
+        <article class="card person-card">
+        <div class="photo photo-placeholder">Team member photo</div>
+        <span class="eyebrow">SEP1 team member</span>
+        <h3>Patrick Falk Juul</h3>
+        <a class="email" href="mailto:">372563@via.dk</a>
+        <a class="btn btn-secondary" href="mailto:">Email developer</a>
+      </article>
+<!-- Member 2 -->
+      <article class="card person-card">
+        <div class="photo photo-placeholder">Team member photo</div>
+        <span class="eyebrow">SEP1 team member</span>
+        <h3>[Full name]</h3>
+        <a class="email" href="mailto:">[VIA email address]</a>
+        <a class="btn btn-secondary" href="mailto:">Email developer</a>
+      </article>
+<!-- Member 3 -->
+      <article class="card person-card">
+        <div class="photo photo-placeholder">Team member photo</div>
+        <span class="eyebrow">SEP1 team member</span>
+        <h3>[Full name]</h3>
+        <a class="email" href="mailto:">[VIA email address]</a>
+        <a class="btn btn-secondary" href="mailto:">Email developer</a>
+      </article>
 
+      <!-- Member 4 -->
+      <article class="card person-card">
+        <div class="photo photo-placeholder">Team member photo</div>
+        <span class="eyebrow">SEP1 team member</span>
+        <h3>[Full name]</h3>
+        <a class="email" href="mailto:">[VIA email address]</a>
+        <a class="btn btn-secondary" href="mailto:">Email developer</a>
+      </article>
 
-<article class="developer-card"><img src="dvp4.jpg" alt="Team member photo">
-    <p class="member-role">SEP1 Team Member</p>
-<h2>Full name</h2>
-<a href=""mailto:developer4@example.com>VIA email adress</a>
-<a class="email-button" href="mailto:developer4@example.com">
-    Email developer</a>
-</article>
+      <!-- Member 5 -->
+      <article class="card person-card">
+        <div class="photo photo-placeholder">Team member photo</div>
+        <span class="eyebrow">SEP1 team member</span>
+        <h3>[Full name]</h3>
+        <a class="email" href="mailto:">[VIA email address]</a>
+        <a class="btn btn-secondary" href="mailto:">Email developer</a>
+      </article>
+    </section>
 
-<article class="developer-card"><img src="dvp5.jpg" alt="Team member photo">
-    <p class="member-role">SEP1 Team Member</p>
-<h2>Full name</h2>
-<a href=""mailto:developer5@example.com>VIA email adress</a>
-<a class="email-button" href="mailto:developer5@example.com">
-    Email developer</a>
-</article>
+    <p class="note">Before publishing: add one card per group member with their photo, name and VIA email link.</p>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-left">Setlog / SEP1 Project</span>
+      <span>Fan-made LEGO® collection tracker</span>
+      <span></span>
+    </div>
+  </footer>
 
-</section>
-</main>
-<footer class="site-footer">
-    <p>SETLOG / SEP1 PROJECT</p>
-    <p>Fan-made LEGO collection tracker</p>
-</footer>
 </body>
 </html>

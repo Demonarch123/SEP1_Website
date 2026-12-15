@@ -3,70 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Setlog</title>
+  <title>Setlog – Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-    <a class="logo" href="#">
-         <span class="logo-icon"></span>
-      <span class="logo-text">Setlog</span>
-    </a>
-<nav class="main-nav">
-    <a href="#" class="active"></a>home</nav>
-    <a href="#">About</a>
-      <a href="#">Examples</a>
-      <a href="#">My collection</a>
-      <a href="#">Contact</a>
-</nav>
-</header>
-<main>
-<section class="hero">
-    <div class="hero-text">
-        <p class="eyebrow">01 / The lego collection</p>
-        <h1>One place for every Lego set</h1>
-        <p class="lead">Keep track of the sets you own what you've built, and what's next on your shelf.</p>
-        <div class="button row">
-        <a href="#" class="btn btn-primary">Open my collection</a>
-        <a href="#" class="btn btn-secondary">Explore set examples</a>
-</div>
-    </div>
-    <figure class="hero-visual">
-    <div class="brick-scene">
-    <span class="stud"></span><span class="stud"></span><span class="stud"></span>
-    </div>
-    <div class="brick brick-bottom"></div>
-    <span class="stud"></span><span class="stud"></span><span class="stud"></span><span class="stud"></span>
-    
-</div>
 
- </figure>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-text">Setlog</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="Reason.html">About</a>
+        <a href="Info_about_LEGOSet.html">Examples</a>
+        <a href="Collection.html">My collection</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-</section> 
-  <section class="start">
+  <main>
+    <section class="container hero">
+      <div class="hero-text">
+        <span class="eyebrow">01 / The LEGO® collection</span>
+        <h1>One place for every LEGO® set.</h1>
+        <p class="lead">Keep track of the sets you own, what you've built, and what's next on your shelf.</p>
+        <div class="button-row">
+          <a href="Collection.html" class="btn btn-primary">Open my collection</a>
+          <a href="Info_about_LEGOSet.html" class="btn btn-secondary">Explore set examples</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="blueprint" role="img" aria-label="Illustration of two LEGO bricks stacked on a blueprint grid">
+          <div class="brick brick-top">
+            <span class="stud"></span><span class="stud"></span><span class="stud"></span>
+          </div>
+          <div class="brick brick-bottom">
+            <span class="stud"></span><span class="stud"></span><span class="stud"></span><span class="stud"></span>
+          </div>
+        </div>
+        <figcaption>Fig. 01 / The building blocks</figcaption>
+      </figure>
+    </section>
+
+    <section class="container start">
       <h2>Where to start</h2>
       <div class="cards">
         <article class="card">
           <p class="eyebrow">01 / Learn</p>
           <h3>About the collection</h3>
           <p>What collectors keep track of and why.</p>
-          <a href="#" class="card-link">Read about the collection</a>
+          <a href="Reason.html" class="card-link">Read about the collection</a>
         </article>
         <article class="card">
-   <p class="eyebrow">02 / Explore</p>
+          <p class="eyebrow">02 / Explore</p>
           <h3>Set examples</h3>
           <p>See sample sets across three LEGO® themes.</p>
-          <a href="#" class="card-link">Browse examples</a>
+          <a href="Info_about_LEGOSet.html" class="card-link">Browse examples</a>
         </article>
-        </div>
+        <article class="card">
+          <p class="eyebrow">03 / Organize</p>
+          <h3>My collection</h3>
+          <p>Add sets, filter by theme or build status, and remove sets you no longer own.</p>
+          <a href="Collection.html" class="card-link">Manage my sets</a>
+        </article>
+      </div>
     </section>
+  </main>
 
-   </main>         
-<footer class="site-footer">
-    <span class="footer-left">Setlog / SEP1 Project</span>
-    <span class="footer-center">Fan-made LEGO® collection tracker</span>
-    <span class="footer-right"></span>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-left">Setlog / SEP1 Project</span>
+      <span>Fan-made LEGO® collection tracker</span>
+      <span></span>
+    </div>
   </footer>
+
 </body>
 </html>
-

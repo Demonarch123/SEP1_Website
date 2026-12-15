@@ -3,24 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <title>Setlog – About the collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-    <a class="logo" href="#">
-         <span class="logo-icon"></span>
-      <span class="logo-text">Setlog</span>
-    </a>
-<nav class="main-nav">
-    <a href="#" class="active"></a>About</nav>a>
-    <a href="#">About</a>
-      <a href="#">Examples</a>
-      <a href="#">My collection</a>
-      <a href="#">Contact</a>
-</nav>
-</header>
-<main>
-  
-</main>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-text">Setlog</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="Reason.html" aria-current="page">About</a>
+        <a href="Info_about_LEGOSet.html">Examples</a>
+        <a href="Collection.html">My collection</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <span class="eyebrow">02 / About</span>
+      <h1>About the collection</h1>
+      <p class="lead">A set-by-set record for LEGO® builders and collectors.</p>
+    </section>
+
+    <section class="grid-2">
+      <article class="card">
+        <p class="eyebrow">01 / Domain</p>
+        <h2>What gets collected?</h2>
+        <p>Complete LEGO® sets, from display models to playsets. Each record captures the official set number, name, theme, release year and piece count.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">02 / Audience</p>
+        <h2>Who uses Setlog?</h2>
+        <p>Casual builders and LEGO® enthusiasts who want to keep track of the sets they own and see which ones are built or still waiting.</p>
+      </article>
+    </section>
+
+    <section class="card card-highlight">
+      <p class="eyebrow">03 / Why it matters</p>
+      <h2>Spend less time checking the shelf</h2>
+      <p>A set number distinguishes similar releases. A build status makes it easy to see what's next, and theme filters help you find related sets without digging through boxes.</p>
+      <a href="Info_about_LEGOSet.html" class="btn btn-primary">See collection examples</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-left">Setlog / SEP1 Project</span>
+      <span>Fan-made LEGO® collection tracker</span>
+      <span></span>
+    </div>
+  </footer>
+
 </body>
+</html>
