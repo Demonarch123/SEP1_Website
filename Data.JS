@@ -1,4 +1,4 @@
-//* Fælles hjælpefunktioner til at hente data fra data/sets.json*//
+
 
 async function loadSetData() {
   const response = await fetch("data/sets.json");
