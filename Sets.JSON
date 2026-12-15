@@ -1,0 +1,12 @@
+{
+  "examples": [
+    { "number": "10311", "name": "Orchid", "theme": "Botanicals", "pieces": 608, "image": "" },
+    { "number": "21338", "name": "A-Frame Cabin", "theme": "Ideas", "pieces": 2082, "image": "" },
+    { "number": "75356", "name": "Executor Super Star Destroyer", "theme": "Star Wars", "pieces": 630, "image": "" }
+  ],
+  "collection": [
+    { "number": "21338", "name": "A-Frame Cabin", "theme": "Ideas", "pieces": 2082, "status": "To build" },
+    { "number": "75356", "name": "Executor Super Star Destroyer", "theme": "Star Wars", "pieces": 630, "status": "Built" },
+    { "number": "10311", "name": "Orchid", "theme": "Botanicals", "pieces": 608, "status": "Built" }
+  ]
+}
